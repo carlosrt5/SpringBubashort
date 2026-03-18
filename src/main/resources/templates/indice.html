@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de Inicio</title>
+</head>
+<body>
+
+    <h1 th:text="${saludo}"></h1>
+    <hr>
+
+    <h2>Datos del Individuo:</h2>
+    <ul>
+        <li><b>Nombre:</b> <span th:text="${Individuo.nombre}"></span></li>
+        <li><b>Apellido:</b> <span th:text="${Individuo.apellido}"></span></li>
+        <li><b>Edad:</b> <span th:text="${Individuo.edad}"></span></li>
+        <li><b>Correo:</b> <span th:text="${Individuo.correo}"></span></li>
+        <li><b>Teléfono:</b> <span th:text="${Individuo.telefono}"></span></li>
+    </ul>
+
+    <hr>
+    
+    <h2>Algoritmo Bubble Sort:</h2>
+    
+    <p><b>Arreglo original:</b> 
+        <span style="color: red;" th:text="${arregloOriginal}"></span>
+    </p>
+    
+    <p><b>Arreglo ordenado:</b> 
+        <span style="color: blue; font-weight: bold;" th:text="${arregloOrdenado}"></span>
+    </p>
+
+</body>
+</html>
